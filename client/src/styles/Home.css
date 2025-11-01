@@ -1,0 +1,28 @@
+.home-container {
+  background: #f5f8ff;
+  min-height: 100vh;
+}
+
+.content {
+  padding: 30px;
+  text-align: center;
+}
+
+.note {
+  color: #ff8800;
+  margin-bottom: 10px;
+}
+
+.flight-grid {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.no-flights {
+  background: rgb(218, 162, 162);
+  padding: 20px;
+  border-radius: 15px;
+  color: #777;
+}

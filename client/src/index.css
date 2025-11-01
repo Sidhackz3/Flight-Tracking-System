@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌙 Custom dark mode flight theme */
+body {
+  @apply bg-gradient-to-br from-gray-900 via-slate-800 to-gray-900 text-gray-100 min-h-screen font-sans;
+}
+
+/* ✨ Smooth animations */
+* {
+  transition: all 0.2s ease-in-out;
+}
+
+/* 🧭 Navbar */
+.navbar {
+  @apply flex justify-between items-center px-6 py-4 bg-gray-800/60 backdrop-blur-md shadow-lg border-b border-gray-700;
+}
+
+.nav-link {
+  @apply text-gray-300 hover:text-yellow-400 font-medium px-3;
+}
+
+/* 💺 Flight Cards */
+.flight-card {
+  @apply bg-gray-800/70 border border-gray-700 rounded-2xl p-5 shadow-xl hover:scale-[1.02];
+}
+
+.flight-card h2 {
+  @apply text-xl font-semibold text-yellow-400;
+}
+
+.flight-card .info {
+  @apply text-sm text-gray-400 mt-1;
+}
+
+/* 🧭 Search Input */
+.search-box {
+  @apply bg-gray-800 border border-gray-700 rounded-lg px-4 py-2 w-full focus:ring-2 focus:ring-yellow-400 focus:outline-none;
+}
+
+/* 🔘 Buttons */
+.btn-primary {
+  @apply bg-yellow-500 hover:bg-yellow-400 text-gray-900 font-bold py-2 px-6 rounded-lg shadow-md;
+}
+
+.btn-secondary {
+  @apply bg-gray-700 hover:bg-gray-600 text-gray-200 font-semibold py-2 px-6 rounded-lg;
+}
+
+/* 🕐 Loader */
+.loader {
+  @apply border-4 border-gray-700 border-t-yellow-400 rounded-full w-10 h-10 animate-spin mx-auto mt-8;
+}
+
+/* index.css */
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(120deg, #1606f6, #f00c0c);
+  min-height: 100vh;
+}
+
+input {
+  outline: none;
+  transition: all 0.3s;
+}
+
+input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+  transition: 0.2s ease;
+}
+
+a:hover {
+  text-decoration: underline;
+}
